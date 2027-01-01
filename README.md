@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Karim Abdallah, Cloud & Cybersecurity Engineer, AWS Certified Solutions Architect – Associate" />
+  <img src="./header.svg" width="100%" alt="Karim Abdallah, Cloud & Cybersecurity Engineer, AWS Certified Solutions Architect – Associate" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ I design cloud architectures and the security controls around them: identity, ne
 ## 🏅 Certifications
 
 <p align="center">
-  <img src="./assets/certifications.svg" width="100%" alt="Earned: AWS Cloud Practitioner, AWS Solutions Architect – Associate. In progress: Terraform Associate, AWS Security Specialty." />
+  <img src="./certifications.svg" width="100%" alt="Earned: AWS Cloud Practitioner, AWS Solutions Architect – Associate. In progress: Terraform Associate, AWS Security Specialty." />
 </p>
 
 **Also completed:** Google Cloud Fundamentals · Cisco CCNA – Introduction to Networking & Security · Fortinet NSE Associate · TryHackMe Web Application Pentesting<br />
