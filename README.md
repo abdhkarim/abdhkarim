@@ -10,10 +10,21 @@
 
 I design cloud architectures and the security controls around them: identity, network segmentation, logging and compliance. I'm based in Marseille, France.
 
-- 🏗️ **Building:** a Cloud Security Engineering Lab with Terraform, Python and GitHub Actions
-- 📚 **Studying for:** Terraform Associate and AWS Security Specialty
-- 🎓 **Education:** engineering degree and Master's double program at Polytech Marseille, Aix-Marseille Université, in IT Reliability & Security (SecNumEdu label, ANSSI)
+🎓 Engineering degree and Master's double program at Polytech Marseille, Aix-Marseille Université, in IT Reliability & Security (SecNumEdu label, ANSSI)
 
+## 🏗️ Now building: Cloud Security Engineering Lab
+
+<p align="center">
+  <img src="./lab.svg" width="100%" alt="Three parts: secure AWS infrastructure in Terraform, an IAM Security Auditor in Python, and a DevSecOps pipeline in GitHub Actions" />
+</p>
+
+I started this lab in January 2027 to prepare for **HashiCorp Terraform Associate** and **AWS Certified Security – Specialty** by building what they cover. It is designed to run locally, with no cloud bill.
+
+| Part | Goal | Prepares for | Status |
+|:--|:--|:--|:--|
+| **Secure AWS infrastructure** | Describe a secure AWS environment entirely as code | Terraform Associate, Security Specialty | 🚧 In progress |
+| **IAM Security Auditor** | Find risky permissions in IAM policies before they are used | Security Specialty | 🗓️ Planned |
+| **DevSecOps pipeline** | Check every change automatically before it is accepted | Terraform Associate, Security Specialty | 🗓️ Planned |
 
 ## 🏅 Certifications
 
@@ -32,11 +43,10 @@ I design cloud architectures and the security controls around them: identity, ne
 - Worked on audit logging for **PCI DSS** compliance
 - Covered logging and monitoring controls in an **ISO/IEC 27001** internal audit
 
-## 🚀 Projects
+## 🚀 Other projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| **Cloud Security Engineering Lab**<br />🚧 In progress | Secure AWS infrastructure as code, an IAM security auditor and a DevSecOps pipeline | Terraform, Python, GitHub Actions |
 | [**KHRAL**](https://github.com/abdhkarim/KHRAL) | Web vulnerability testing tool based on the OWASP Top 10: SQL injection, XSS, authentication, network scanning | Python |
 | [**Async MPC Orchestration**](https://github.com/abdhkarim/mp-spdz-async-orchestration) | Secure multi-party computation prototype that keeps working when participants crash | C++, MP-SPDZ |
 
