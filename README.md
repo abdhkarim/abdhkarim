@@ -14,6 +14,7 @@ I design cloud architectures and the security controls around them: identity, ne
 - 📚 **Studying for:** Terraform Associate and AWS Security Specialty
 - 🎓 **Education:** engineering degree and Master's double program at Polytech Marseille, Aix-Marseille Université, in IT Reliability & Security (SecNumEdu label, ANSSI)
 
+
 ## 🏅 Certifications
 
 <p align="center">
