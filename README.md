@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Karim Abdallah, Cloud & Cybersecurity Engineer, AWS Certified Solutions Architect – Associate" />
+  <img src="./headers.svg" width="100%" alt="Karim Abdallah, Cloud & Cybersecurity Engineer, AWS Certified Solutions Architect – Associate" />
 </p>
 
 <p align="center">
