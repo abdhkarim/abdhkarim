@@ -1,84 +1,67 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hello+👋;+I’m+Karim+Abdallah;Cloud+%26+Cybersecurity+Engineer;Welcome+to+my+GitHub!" />
-</h1>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Karim Abdallah, Cloud & Cybersecurity Engineer, AWS Certified Solutions Architect – Associate" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/karimabd"><img src="https://img.shields.io/badge/LinkedIn-0B1526?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:karimabdallah-pro@outlook.fr"><img src="https://img.shields.io/badge/Email-FF9F1C?style=for-the-badge" alt="Email" /></a>
+  <a href="https://github.com/abdhkarim?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B1526?style=for-the-badge" alt="Repositories" /></a>
+</p>
+
+I design cloud architectures and the security controls around them: identity, network segmentation, logging and compliance. I'm based in Marseille, France.
+
+- 🏗️ **Building:** a Cloud Security Engineering Lab with Terraform, Python and GitHub Actions
+- 📚 **Studying for:** Terraform Associate and AWS Security Specialty
+- 🎓 **Education:** engineering degree and Master's double program at Polytech Marseille, Aix-Marseille Université, in IT Reliability & Security (SecNumEdu label, ANSSI)
+
+## 🏅 Certifications
+
+<p align="center">
+  <img src="./assets/certifications.svg" width="100%" alt="Earned: AWS Cloud Practitioner, AWS Solutions Architect – Associate. In progress: Terraform Associate, AWS Security Specialty." />
+</p>
+
+**Also completed:** Google Cloud Fundamentals · Cisco CCNA – Introduction to Networking & Security · Fortinet NSE Associate · TryHackMe Web Application Pentesting<br />
+**Also in preparation:** PECB ISO 27001
+
+## 💼 Experience
+
+**Cloud Security Intern, Thales** · April – October 2026
+
+- Designed a Mini-SOC for a payment environment
+- Worked on audit logging for **PCI DSS** compliance
+- Covered logging and monitoring controls in an **ISO/IEC 27001** internal audit
+
+## 🚀 Projects
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| **Cloud Security Engineering Lab**<br />🚧 In progress | Secure AWS infrastructure as code, an IAM security auditor and a DevSecOps pipeline | Terraform, Python, GitHub Actions |
+| [**KHRAL**](https://github.com/abdhkarim/KHRAL) | Web vulnerability testing tool based on the OWASP Top 10: SQL injection, XSS, authentication, network scanning | Python |
+| [**Async MPC Orchestration**](https://github.com/abdhkarim/mp-spdz-async-orchestration) | Secure multi-party computation prototype that keeps working when participants crash | C++, MP-SPDZ |
+
+## 🧰 Tech stack
+
+**Cloud & DevOps**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,jenkins,azure,gcp,linux,kali&theme=light" />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,jenkins,azure,gcp,linux,kali&theme=dark" alt="AWS, Terraform, Docker, Kubernetes, GitHub Actions, Jenkins, Azure, Google Cloud, Linux, Kali Linux" />
+</picture>
+
+**Languages**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,bash,java,c,cpp,r,js,ts,php&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py,bash,java,c,cpp,r,js,ts,php&theme=dark" alt="Python, Bash, Java, C, C++, R, JavaScript, TypeScript, PHP" />
+</picture>
+
+**Web, data & tools**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,express,mysql,mongodb,git,postman&theme=light" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql,mongodb,git,postman&theme=dark" alt="React, Node.js, Express, MySQL, MongoDB, Git, Postman" />
+</picture>
 
 ---
 
-## 📫 Contact Me  
-
-<div align="center">
-  <a href="mailto:karimabdallah-pro@outlook.fr">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/karim-abdallah-0b892b1b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/abdhkarim">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</div>
-
----
-<div align="center">
-
-## 👨‍💻 About Me  
-
-🎓 Computer Science & Cybersecurity student at **Polytech Marseille**, ANSSI-certified FSI Master  
-☁️ Passionate about **Cloud Computing**, **Cybersecurity**, and **cutting-edge tech solutions**  
-🚀 Focused on building **secure, scalable, and innovative systems**
-
-</div>
-
----
-
-## ⚒️ Technical Skills  
-
-### 💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=py,java,cpp,c,r,bash" />
-
-### 🌐 Web Development
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql,mongodb,php" />
-
-### ☁️ Cloud & DevOps
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,terraform,docker,kubernetes,jenkins" />
-
-### 🛠 Tools & Software
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,blender,vscode,cmake,arduino" />
-
-### 🖥️ Operating Systems
-<img src="https://skillicons.dev/icons?i=linux,windows,apple,kali" />
-
----
-
-## 🎓 Certifications  
-
-- ☁️ **AWS Solutions Architect – Associate (SAA-C03)** *(in progress)*  
-- ☁️ AWS Cloud Practitioner  
-- ☁️ Google Cloud Fundamentals *(GCP)*  
-- 🔐 PECB ISO 27001 *(preparation)*  
-- 🌐 Cisco CCNA – Introduction to Networking & Security  
-- 🔑 Fortinet NSE – Associate 
-- 🕵️ TryHackMe – Web Applications pentesting 
-
----
-
-## 📂 Featured Projects  
-
-- 🔒 **WebApp Pentesting** – OWASP Top 10 Security Analysis  
-- ☁️ **AWS Multi-Tier Architecture** – Scalable & Secure Deployment  
-- 📊 **Data Analysis & ML** – Python/R Visualization and Prediction  
-- 🛡️ **Jenkins Security Audit** – CI/CD Vulnerability Assessment *(in progress)* 
-
----
-
-## ⚡ GitHub Stats  
-
-<div align="center">
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=abdhkarim&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=abdhkarim&theme=radical&locale=en&mode=weekly" />
-  <br/><br/>
-  <img width=325 src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdhkarim&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10" />
-</div>
-
-
+<p align="center"><em>Ad augusta per angusta</em></p>
